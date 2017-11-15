@@ -3,22 +3,23 @@ Welcome to the small-town wiki!
 (edit as necessary)
 
 # Topics
-- Research
+- Research - some useful reading to get up to speed on what these things are all about
   - [[MUDs/MUSHes/MOOs|Multi-user-text-games]]
   - [[Adventure games]]
-- Design
+- Design - wish-lists and decisions on features
   - [[Economies]]
   - [[Combat systems]]
   - [[NPC scripting]]
   - [[AI]]
   - [[Accessibility]]
   - [[Localization]]
-- Implementation
+  - [[Plugin system]]
+- Implementation - technical details
   - [[Server]]
   - [[Network]]
   - [[Clients]]
   - [[Website]]
-- Marketing
+- Marketing - strategy
   - [[Advertising]]
   - [[Social media integration]]
   - [[Yearly camp-out/cook-out/convention|Get-together]]
