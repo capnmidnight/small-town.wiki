@@ -3,6 +3,9 @@ Welcome to the small-town wiki!
 (edit as necessary)
 
 # Topics
+- Research
+  - [[MUDs/MUSHes/MOOs|Multi-user-text-games]]
+  - [[Adventure games]]
 - Design
   - [[Economies]]
   - [[Combat systems]]
@@ -18,4 +21,4 @@ Welcome to the small-town wiki!
 - Marketing
   - [[Advertising]]
   - [[Social media integration]]
-  - [[Yearly camp-out/cook-out/convention|get-together]]
+  - [[Yearly camp-out/cook-out/convention|Get-together]]
